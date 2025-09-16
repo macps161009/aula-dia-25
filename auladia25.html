@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página Inicial</title>
+    <style>
+        .titulo{
+            color: rgb(0, 0, 0);
+            justify-content: space-between;
+        }
+        
+        .topo{
+            background-color:  #4a90e2;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            min-height: 100vh;
+            margin: 0;
+            text-align: center;
+        }
+        h1 {
+            font-size: 28px;
+            color: #222;
+            margin-bottom: 30px;
+        }
+        .button-container {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        a {
+            text-decoration: none;
+        }
+        button {
+            background-color: #4a90e2;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-size: 16px;
+            border-radius: 4px;
+            border: #222 solid 2px;
+            cursor: pointer;
+        }
+         .final{
+            background-color: #4a90e2;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        @media (max-width: 600px) {
+            button {
+                
+                font-size: 15px;
+            }
+        }
+         .finaltit{
+            font-size: 20px;
+        }
+        .finalsub{
+            font-size: 15px;
+        }
+        tr:hover{
+            background-color: #4a90e2;
+        }
+    </style>
+</head>
+<body>
+    <div class="topo">
+        <h1 class="titulo">Marcos Júnior da Silva</h1>
+        <h2 id="mensagem">Técnico</h2>
+    </div>
+    <div>
+        <a href="técnico.html">
+            <button> Abra a pagina sobre o técnico</button>
+        </a>
+    </div>
+     <div class="final">
+        <h1 class="finaltit">2025 trabalho escolar</h1>
+        <h1 class="finalsub">Ⓜ 2025</h1>
+    </div>
+</body>
+</html>
